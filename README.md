@@ -64,8 +64,14 @@ Currently practising Easy-level problems and gradually progressing towards Mediu
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0069-sqrtx) |
 ## Math
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
