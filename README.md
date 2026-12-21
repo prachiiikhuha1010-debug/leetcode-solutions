@@ -80,4 +80,20 @@ Currently practising Easy-level problems and gradually progressing towards Mediu
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
