@@ -96,4 +96,8 @@ Currently practising Easy-level problems and gradually progressing towards Mediu
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0100-same-tree) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/prachiiikhuha1010-debug/leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
